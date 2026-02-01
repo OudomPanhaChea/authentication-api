@@ -1,0 +1,11 @@
+# Node modules for frontend
+/frontend/node_modules
+
+# Node modules for backend
+/backend/node_modules
+
+# Next.js build
+/frontend/.next
+
+# Environment files
+*.env
